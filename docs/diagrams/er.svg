@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1150" viewBox="0 0 1280 1150" font-family="Arial, sans-serif">
+<title>Связи таблиц кинотеатра</title>
+<desc>Absolute Cinema   /   SQLite</desc>
+<rect x="0" y="0" width="1280" height="1150" rx="0" fill="#fff" stroke="none" stroke-width="1.5"/>
+<g id="heading">
+<rect x="42" y="35" width="7" height="37" rx="0" fill="#DE472C" stroke="none" stroke-width="1.5"/>
+<text x="66" y="64.9" font-size="35" text-anchor="start" font-weight="700" fill="#192338">Связи таблиц кинотеатра</text>
+<text x="1238" y="61.5" font-size="19" text-anchor="end" font-weight="700" fill="#52617A">Absolute Cinema   /   SQLite</text>
+<rect x="42" y="99" width="1196" height="1.5" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+</g>
+<g id="Roles">
+<rect x="42" y="185" width="326" height="120" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
+<rect x="42" y="185" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
+<text x="59" y="218.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Roles</text>
+<text x="352" y="216.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Роли</text>
+<rect x="43" y="237" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
+<text x="70" y="259.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
+<text x="98" y="260.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
+<text x="352" y="259.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="43" y="271" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="98" y="294.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Name</text>
+<text x="352" y="293.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+</g>
+<g id="Users">
+<rect x="477" y="151" width="326" height="222" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
+<rect x="477" y="151" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
+<text x="494" y="184.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Users</text>
+<text x="787" y="182.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Пользователи</text>
+<rect x="478" y="203" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
+<text x="505" y="225.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
+<text x="533" y="226.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
+<text x="787" y="225.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="478" y="237" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="478" y="237" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="505" y="259.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
+<text x="533" y="260.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">RoleId</text>
+<text x="787" y="259.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="478" y="271" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="533" y="294.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Name</text>
+<text x="787" y="293.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+<rect x="478" y="305" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="533" y="328.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Login</text>
+<text x="787" y="327.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+<rect x="478" y="339" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="533" y="362.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">PasswordHash</text>
+<text x="787" y="361.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+</g>
+<g id="Orders">
+<rect x="912" y="151" width="326" height="222" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
+<rect x="912" y="151" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
+<text x="929" y="184.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Orders</text>
+<text x="1222" y="182.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Заказы</text>
+<rect x="913" y="203" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
+<text x="940" y="225.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
+<text x="968" y="226.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
+<text x="1222" y="225.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="913" y="237" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="913" y="237" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="940" y="259.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
+<text x="968" y="260.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">UserId</text>
+<text x="1222" y="259.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="913" y="271" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="968" y="294.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">CreatedAt</text>
+<text x="1222" y="293.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+<rect x="913" y="305" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="968" y="328.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Status</text>
+<text x="1222" y="327.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+<rect x="913" y="339" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="968" y="362.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Note</text>
+<text x="1222" y="361.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+</g>
+<g id="Movies">
+<rect x="42" y="485" width="326" height="188" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
+<rect x="42" y="485" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
+<text x="59" y="518.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Movies</text>
+<text x="352" y="516.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Фильмы</text>
+<rect x="43" y="537" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
+<text x="70" y="559.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
+<text x="98" y="560.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
+<text x="352" y="559.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="43" y="571" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="43" y="571" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="70" y="593.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
+<text x="98" y="594.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">GenreId</text>
+<text x="352" y="593.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="43" y="605" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="98" y="628.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Title</text>
+<text x="352" y="627.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+<rect x="43" y="639" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="98" y="662.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Duration</text>
+<text x="352" y="661.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+</g>
+<g id="Sessions">
+<rect x="477" y="485" width="326" height="222" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
+<rect x="477" y="485" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
+<text x="494" y="518.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Sessions</text>
+<text x="787" y="516.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Сеансы</text>
+<rect x="478" y="537" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
+<text x="505" y="559.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
+<text x="533" y="560.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
+<text x="787" y="559.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="478" y="571" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="478" y="571" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="505" y="593.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
+<text x="533" y="594.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">MovieId</text>
+<text x="787" y="593.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="478" y="605" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="478" y="605" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="505" y="627.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
+<text x="533" y="628.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">HallId</text>
+<text x="787" y="627.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="478" y="639" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="533" y="662.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">StartsAt</text>
+<text x="787" y="661.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+<rect x="478" y="673" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="533" y="696.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Price</text>
+<text x="787" y="695.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+</g>
+<g id="Tickets">
+<rect x="912" y="468" width="326" height="256" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
+<rect x="912" y="468" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
+<text x="929" y="501.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Tickets</text>
+<text x="1222" y="499.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Билеты</text>
+<rect x="913" y="520" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
+<text x="940" y="542.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
+<text x="968" y="543.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
+<text x="1222" y="542.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="913" y="554" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="913" y="554" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="940" y="576.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
+<text x="968" y="577.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">OrderId</text>
+<text x="1222" y="576.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="913" y="588" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="913" y="588" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="940" y="610.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
+<text x="968" y="611.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">SessionId</text>
+<text x="1222" y="610.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="913" y="622" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="913" y="622" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="940" y="644.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
+<text x="968" y="645.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">SeatId</text>
+<text x="1222" y="644.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="913" y="656" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="968" y="679.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Price</text>
+<text x="1222" y="678.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="913" y="690" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="968" y="713.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">IsActive</text>
+<text x="1222" y="712.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+</g>
+<g id="Genres">
+<rect x="42" y="851" width="326" height="120" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
+<rect x="42" y="851" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
+<text x="59" y="884.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Genres</text>
+<text x="352" y="882.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Жанры</text>
+<rect x="43" y="903" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
+<text x="70" y="925.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
+<text x="98" y="926.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
+<text x="352" y="925.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="43" y="937" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="98" y="960.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Name</text>
+<text x="352" y="959.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+</g>
+<g id="Halls">
+<rect x="477" y="851" width="326" height="120" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
+<rect x="477" y="851" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
+<text x="494" y="884.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Halls</text>
+<text x="787" y="882.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Залы</text>
+<rect x="478" y="903" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
+<text x="505" y="925.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
+<text x="533" y="926.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
+<text x="787" y="925.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="478" y="937" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="533" y="960.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Name</text>
+<text x="787" y="959.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+</g>
+<g id="Seats">
+<rect x="912" y="817" width="326" height="188" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
+<rect x="912" y="817" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
+<text x="929" y="850.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Seats</text>
+<text x="1222" y="848.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Места</text>
+<rect x="913" y="869" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
+<text x="940" y="891.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
+<text x="968" y="892.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
+<text x="1222" y="891.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="913" y="903" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="913" y="903" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="940" y="925.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
+<text x="968" y="926.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">HallId</text>
+<text x="1222" y="925.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="913" y="937" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="968" y="960.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Row</text>
+<text x="1222" y="959.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<rect x="913" y="971" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="968" y="994.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Number</text>
+<text x="1222" y="993.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+</g>
+<g id="relationships">
+<polyline points="368,254 477,254" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="383" y="244.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">1</text>
+<text x="452" y="244.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">0..*</text>
+<polyline points="803,254 912,254" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="818" y="244.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">1</text>
+<text x="887" y="244.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">0..*</text>
+<polyline points="368,588 477,588" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="383" y="578.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">1</text>
+<text x="452" y="578.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">0..*</text>
+<polyline points="803,605 912,605" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="818" y="595.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">1</text>
+<text x="887" y="595.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">0..*</text>
+<polyline points="803,920 912,920" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="818" y="910.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">1</text>
+<text x="887" y="910.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">0..*</text>
+<polyline points="1075,373 1075,468" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="1088" y="398.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">1</text>
+<text x="1088" y="455.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">0..*</text>
+<polyline points="205,851 205,673" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="218" y="838.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">1</text>
+<text x="218" y="698.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">0..*</text>
+<polyline points="640,851 640,707" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="653" y="838.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">1</text>
+<text x="653" y="732.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">0..*</text>
+<polyline points="1075,817 1075,724" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="1088" y="804.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">1</text>
+<text x="1088" y="749.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">0..*</text>
+</g>
+<rect x="42" y="1038" width="1196" height="1.5" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<text x="42" y="1080.5" font-size="19" text-anchor="start" font-weight="700" fill="#B73520">PK</text>
+<text x="80" y="1080.5" font-size="19" text-anchor="start" font-weight="400" fill="#52617A">первичный ключ</text>
+<text x="340" y="1080.5" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">FK</text>
+<text x="378" y="1080.5" font-size="19" text-anchor="start" font-weight="400" fill="#52617A">внешний ключ</text>
+<text x="620" y="1080.5" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">1</text>
+<text x="658" y="1080.5" font-size="19" text-anchor="start" font-weight="400" fill="#52617A">одна запись</text>
+<text x="883" y="1080.5" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">0..*</text>
+<text x="921" y="1080.5" font-size="19" text-anchor="start" font-weight="400" fill="#52617A">нет записей, одна или больше</text>
+<text x="42" y="1121.8" font-size="20" text-anchor="start" font-weight="400" fill="#192338">На одно место на одном сеансе может быть только один действующий билет (IsActive = 1).</text>
+</svg>
