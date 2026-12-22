@@ -26,7 +26,8 @@
                     </StackPanel>
                     <DockPanel DockPanel.Dock="Bottom" Margin="0,8,0,0">
                         <StackPanel x:Name="EditPanel" Orientation="Horizontal" DockPanel.Dock="Right" Visibility="Collapsed">
-                            <Button Content="Изменить сеанс" Click="Edit_Click" Width="115"/>
+                            <Button x:Name="NewSessionButton" Content="Добавить сеанс" Click="Session_Click" Width="110" Margin="0,0,6,0"/>
+                            <Button x:Name="EditButton" Content="Изменить сеанс" Click="Session_Click" Width="110"/>
                         </StackPanel>
                         <StackPanel Orientation="Horizontal">
                             <Label Content="Свободные места"/>
@@ -62,6 +63,34 @@
                             <DataGridTextColumn Header="Ряд" Binding="{Binding Seat.Row}" Width="65"/>
                             <DataGridTextColumn Header="Место" Binding="{Binding Seat.Number}" Width="65"/>
                             <DataGridTextColumn Header="Цена, руб." Binding="{Binding Session.Price}" Width="85"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </TabItem>
+            <TabItem x:Name="OrdersTab" Header="Заказы" Visibility="Collapsed">
+                <DockPanel Margin="8">
+                    <Button DockPanel.Dock="Top" Content="Обновить" Width="90" Height="25" HorizontalAlignment="Left"
+                            Margin="0,0,0,6" Click="Refresh_Click"/>
+                    <StackPanel DockPanel.Dock="Bottom">
+                        <TextBlock Text="Билеты" Margin="0,6,0,3"/>
+                        <ListBox x:Name="OrderTickets" Height="65"/>
+                        <DockPanel x:Name="StaffPanel" Margin="0,8,0,0">
+                            <Button x:Name="CancelOrder" Content="Отменить заказ" DockPanel.Dock="Right" Width="110" Margin="5,0,0,0" Click="UpdateOrder_Click"/>
+                            <Button x:Name="ConfirmOrder" Content="Подтвердить" DockPanel.Dock="Right" Width="95" Margin="5,0,0,0" Click="UpdateOrder_Click"/>
+                            <Button Content="Сохранить" DockPanel.Dock="Right" Width="85" Margin="5,0,0,0" Click="UpdateOrder_Click"/>
+                            <Label Content="Примечание"/>
+                            <TextBox x:Name="Note" MaxLength="500" VerticalContentAlignment="Center"/>
+                        </DockPanel>
+                    </StackPanel>
+                    <DataGrid x:Name="Orders" IsReadOnly="True" AutoGenerateColumns="False" HeadersVisibility="Column"
+                              SelectionMode="Single" SelectionChanged="OrderSelected">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="№" Binding="{Binding Id}" Width="55"/>
+                            <DataGridTextColumn Header="Дата заказа" Binding="{Binding CreatedAt, StringFormat='dd.MM.yyyy HH:mm'}" Width="140"/>
+                            <DataGridTextColumn Header="Зритель" Binding="{Binding User.Name}" Width="*"/>
+                            <DataGridTextColumn Header="Билеты" Binding="{Binding Tickets.Count}" Width="65"/>
+                            <DataGridTextColumn Header="Статус" Binding="{Binding Status}" Width="125"/>
+                            <DataGridTextColumn Header="Примечание" Binding="{Binding Note}" Width="*"/>
                         </DataGrid.Columns>
                     </DataGrid>
                 </DockPanel>

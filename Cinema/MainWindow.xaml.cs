@@ -32,6 +32,8 @@ public partial class MainWindow : Window
         sessions = service.Schedule();
         ShowFilms();
         ShowCart();
+        Orders.ItemsSource = user == null ? null : service.Orders(user.Id);
+        Orders.SelectedIndex = 0;
     }
 
     private void ShowFilms()
@@ -75,10 +77,14 @@ public partial class MainWindow : Window
             Tabs.SelectedIndex = 0;
         }
 
-        Account.Text = user == null ? "Гость" : $"{user.Name} ({user.Role.Name})";
+        Account.Text = user == null ? "Гость" : $"{user.Login} ({user.Role.Name})";
         AccountButton.Content = user == null ? "Войти" : "Выйти";
         CartTab.IsEnabled = user != null;
-        DatabaseButton.Visibility = EditPanel.Visibility =
+        OrdersTab.Visibility = user == null ? Visibility.Collapsed : Visibility.Visible;
+        OrdersTab.Header = user?.Role.Name == "Зритель" ? "Мои заказы" : "Заказы";
+        StaffPanel.Visibility = user?.Role.Name is "Менеджер" or "Администратор" ?
+            Visibility.Visible : Visibility.Collapsed;
+        DatabaseButton.Visibility = EditPanel.Visibility = CancelOrder.Visibility =
             user?.Role.Name == "Администратор" ? Visibility.Visible : Visibility.Collapsed;
         Refresh();
     }
@@ -181,10 +187,48 @@ public partial class MainWindow : Window
             new DatabaseWindow(path) { Owner = this }.ShowDialog();
     }
 
-    private void Edit_Click(object sender, RoutedEventArgs e)
+    private void Session_Click(object sender, RoutedEventArgs e)
     {
-        if (user?.Role.Name != "Администратор" || Shows.SelectedItem is not Session session) return;
+        if (user?.Role.Name != "Администратор") return;
+        Session? session = sender == EditButton ? Shows.SelectedItem as Session : null;
+        if (sender == EditButton && session == null) return;
         var window = new SessionWindow(service, user.Id, session) { Owner = this };
         if (window.ShowDialog() == true) Refresh();
+    }
+
+    private void OrderSelected(object sender, RoutedEventArgs e)
+    {
+        var order = Orders.SelectedItem as Order;
+        Note.Text = order?.Note ?? "";
+        StaffPanel.IsEnabled = order != null && order.Status != "Отменён";
+        ConfirmOrder.IsEnabled = order?.Status == "Новый";
+        OrderTickets.ItemsSource = order?.Tickets.Select(t =>
+            $"{t.Session.Movie.Title}, {t.Session.StartsAt:dd.MM.yyyy HH:mm}, {t.Session.Hall.Name} зал, " +
+            $"{t.Seat.Place}, {t.Price} руб.");
+    }
+
+    private void UpdateOrder_Click(object sender, RoutedEventArgs e)
+    {
+        if (user == null || Orders.SelectedItem is not Order order) return;
+        string status = order.Status;
+        if (sender == ConfirmOrder) status = "Подтверждён";
+        if (sender == CancelOrder)
+        {
+            if (MessageBox.Show(this, $"Отменить заказ № {order.Id}? Места освободятся.",
+                    "Отмена заказа", MessageBoxButton.YesNo, MessageBoxImage.Warning,
+                    MessageBoxResult.No) != MessageBoxResult.Yes) return;
+            status = "Отменён";
+        }
+        try
+        {
+            service.UpdateOrder(user.Id, order.Id, status, Note.Text);
+            Refresh();
+            Orders.SelectedItem = Orders.Items.Cast<Order>().First(o => o.Id == order.Id);
+            StatusText.Text = $"Заказ № {order.Id} сохранён.";
+        }
+        catch (InvalidOperationException error)
+        {
+            StatusText.Text = error.Message;
+        }
     }
 }

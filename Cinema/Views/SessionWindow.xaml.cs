@@ -40,7 +40,7 @@ public partial class SessionWindow : Window
             ErrorText.Text = "Проверьте дату и время.";
             return;
         }
-        if (!int.TryParse(PriceBox.Text, out int price) || price <= 0)
+        if (!int.TryParse(PriceBox.Text, out int price) || price <= 0 || price > 100000)
         {
             ErrorText.Text = "Введите целую цену от 1 до 100 000 рублей.";
             return;
