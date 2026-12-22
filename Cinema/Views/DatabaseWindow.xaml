@@ -1,0 +1,129 @@
+<Window x:Class="Cinema.Views.DatabaseWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Style="{StaticResource {x:Type Window}}"
+        Title="База данных · Absolute Cinema" WindowStartupLocation="CenterOwner"
+        Width="1180" Height="690" MinWidth="720" MinHeight="460">
+    <Window.Resources>
+        <Style TargetType="TabItem">
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Foreground" Value="{StaticResource Slate}"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="TabItem">
+                        <Border x:Name="HeaderLine" Background="Transparent" Margin="0,0,24,0"
+                                Padding="0,7,0,9" BorderThickness="0,0,0,3">
+                            <ContentPresenter ContentSource="Header"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="HeaderLine" Property="BorderBrush" Value="{StaticResource Accent}"/>
+                                <Setter Property="Foreground" Value="{StaticResource Ink}"/>
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Foreground" Value="{StaticResource Accent}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="DataGridCell">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="DataGridCell">
+                        <Border Background="{TemplateBinding Background}" Padding="4,0">
+                            <ContentPresenter VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="24,16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <DockPanel>
+            <TextBlock DockPanel.Dock="Right" VerticalAlignment="Center" Foreground="#14664F" FontWeight="SemiBold"
+                       Text="{Binding Version, StringFormat='Подключено к SQLite {0}  ·  Только чтение'}"/>
+            <TextBlock Text="Сверка заказов № 101–108" Style="{StaticResource Title}"/>
+        </DockPanel>
+
+        <Grid Grid.Row="1" Margin="0,10,0,9">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="106"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <TextBlock Text="Файл базы" Style="{StaticResource Muted}"/>
+            <TextBlock Grid.Column="1" Text="{Binding FileName}" ToolTip="{Binding FilePath}" TextTrimming="CharacterEllipsis"/>
+            <TextBlock Grid.Row="1" Text="Миграции" Style="{StaticResource Muted}"/>
+            <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding Migrations}" TextWrapping="Wrap"/>
+        </Grid>
+
+        <TabControl Grid.Row="2" x:Name="DataTabs" Background="White" BorderThickness="0" Padding="0,7,0,0">
+            <TabItem Header="Исходный журнал · Заказы.csv">
+                <DataGrid ItemsSource="{Binding Journal}" RowHeight="42" ColumnWidth="Auto">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Заказ" Binding="{Binding Id}"/>
+                        <DataGridTextColumn Header="Дата" Binding="{Binding Date}"/>
+                        <DataGridTextColumn Header="Зритель" Binding="{Binding Name}"/>
+                        <DataGridTextColumn Header="Логин" Binding="{Binding Login}"/>
+                        <DataGridTextColumn Header="Фильм" Binding="{Binding Film}" Width="*" MinWidth="161"/>
+                        <DataGridTextColumn Header="Жанр" Binding="{Binding Genre}"/>
+                        <DataGridTextColumn Header="Мин." Binding="{Binding Minutes}"/>
+                        <DataGridTextColumn Header="Зал" Binding="{Binding Hall}"/>
+                        <DataGridTextColumn Header="Сеанс" Binding="{Binding Start}"/>
+                        <DataGridTextColumn Header="Места" Binding="{Binding Seats}"/>
+                        <DataGridTextColumn Header="Цена, ₽" Binding="{Binding Price}"/>
+                        <DataGridTextColumn Header="Статус" Binding="{Binding Status}"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </TabItem>
+            <TabItem Header="Билеты после переноса в базу">
+                <DataGrid ItemsSource="{Binding Tickets}" RowHeight="26" ColumnWidth="Auto">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Заказ" Binding="{Binding OrderId}" MinWidth="75"/>
+                        <DataGridTextColumn Header="Билет" Binding="{Binding TicketId}" MinWidth="75"/>
+                        <DataGridTextColumn Header="Дата заказа" Binding="{Binding CreatedAt, StringFormat=dd.MM.yyyy}" MinWidth="115"/>
+                        <DataGridTextColumn Header="Зритель" Binding="{Binding Name}" MinWidth="140"/>
+                        <DataGridTextColumn Header="Фильм" Binding="{Binding Film}" Width="*" MinWidth="161"/>
+                        <DataGridTextColumn Header="Зал" Binding="{Binding Hall}" MinWidth="91"/>
+                        <DataGridTextColumn Header="Сеанс" Binding="{Binding StartsAt, StringFormat='dd.MM.yyyy HH:mm'}" MinWidth="150"/>
+                        <DataGridTextColumn Header="Ряд" Binding="{Binding Row}" MinWidth="65"/>
+                        <DataGridTextColumn Header="Место" Binding="{Binding Number}" MinWidth="75"/>
+                        <DataGridTextColumn Header="Цена, ₽" Binding="{Binding Price}" MinWidth="80"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </TabItem>
+        </TabControl>
+
+        <DockPanel Grid.Row="3" Margin="0,12,0,0">
+            <Button DockPanel.Dock="Right" Content="Закрыть" IsCancel="True" VerticalAlignment="Center"/>
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="106"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <TextBlock Text="В журнале" Style="{StaticResource Muted}"/>
+                <TextBlock Grid.Column="1" x:Name="SourceTotal" Style="{StaticResource Muted}"/>
+                <TextBlock Grid.Row="1" Text="В базе" FontWeight="SemiBold" Margin="0,3,0,0"/>
+                <TextBlock Grid.Row="1" Grid.Column="1" x:Name="ResultTotal" FontWeight="SemiBold" Margin="0,3,0,0"/>
+            </Grid>
+        </DockPanel>
+    </Grid>
+</Window>

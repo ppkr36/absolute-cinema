@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1770" viewBox="0 0 1240 1770" font-family="Arial, sans-serif">
+<title>Обновление сеанса</title>
+<desc>Absolute Cinema   /   Изменение товара</desc>
+<rect x="0" y="0" width="1240" height="1770" rx="0" fill="#fff" stroke="none" stroke-width="1.5"/>
+<g id="heading">
+<rect x="42" y="35" width="7" height="37" rx="0" fill="#DE472C" stroke="none" stroke-width="1.5"/>
+<text x="66" y="64.9" font-size="35" text-anchor="start" font-weight="700" fill="#192338">Обновление сеанса</text>
+<text x="1198" y="61.5" font-size="19" text-anchor="end" font-weight="700" fill="#52617A">Absolute Cinema   /   Изменение товара</text>
+<rect x="42" y="99" width="1156" height="1.5" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+</g>
+<g id="start">
+<rect x="251" y="137" width="200" height="58" rx="29" fill="#192338" stroke="none" stroke-width="1"/>
+<text x="351" y="173.5" font-size="22" text-anchor="middle" font-weight="700" fill="white">Начало</text>
+</g>
+<g id="input">
+<polygon points="107,235 620,235 595,325 82,325" fill="#FFFFFF" stroke="#45526A" stroke-width="2" stroke-linejoin="round"/>
+<text x="351" y="274.0" font-size="22" text-anchor="middle" font-weight="400" fill="#192338">Выбор сеанса. Ввод фильма, зала,</text>
+<text x="351" y="301.0" font-size="22" text-anchor="middle" font-weight="400" fill="#192338">времени и цены. Подтверждение правок</text>
+</g>
+<g id="admin">
+<polygon points="351,365 641,437 351,509 61,437" fill="#FFF1EC" stroke="#DE472C" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="351" y="431.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">У пользователя роль</text>
+<text x="351" y="458.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">«Администратор»?</text>
+</g>
+<g id="time">
+<polygon points="351,551 655,634 351,717 47,634" fill="#FFF1EC" stroke="#DE472C" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="351" y="628.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">Время в будущем и цена</text>
+<text x="351" y="655.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">от 1 до 100 000 рублей?</text>
+</g>
+<g id="exists">
+<polygon points="351,759 641,838 351,917 61,838" fill="#FFF1EC" stroke="#DE472C" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="351" y="832.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">В базе есть</text>
+<text x="351" y="859.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">этот фильм и зал?</text>
+</g>
+<g id="valid">
+<polygon points="351,958 655,1033 351,1108 47,1033" fill="#FFF1EC" stroke="#DE472C" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="351" y="1027.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">Сеанс найден</text>
+<text x="351" y="1054.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">и ещё не начался?</text>
+</g>
+<g id="ticket">
+<polygon points="351,1149 655,1234 351,1319 47,1234" fill="#FFF1EC" stroke="#DE472C" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="351" y="1228.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">Меняют зал, фильм или время</text>
+<text x="351" y="1255.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">после выдачи билетов?</text>
+</g>
+<g id="free">
+<polygon points="351,1360 655,1439 351,1518 47,1439" fill="#FFF1EC" stroke="#DE472C" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="351" y="1433.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">Зал свободен</text>
+<text x="351" y="1460.0" font-size="22" text-anchor="middle" font-weight="700" fill="#192338">на всё время показа?</text>
+</g>
+<g id="save">
+<rect x="86" y="1557" width="530" height="88" rx="0" fill="#F2F5FA" stroke="#45526A" stroke-width="2"/>
+<text x="351" y="1595.0" font-size="22" text-anchor="middle" font-weight="400" fill="#192338">Сохранить параметры сеанса</text>
+<text x="351" y="1622.0" font-size="22" text-anchor="middle" font-weight="400" fill="#192338">и подтвердить транзакцию</text>
+</g>
+<g id="end">
+<rect x="251" y="1682" width="200" height="58" rx="29" fill="#192338" stroke="none" stroke-width="1"/>
+<text x="351" y="1718.5" font-size="22" text-anchor="middle" font-weight="700" fill="white">Конец</text>
+</g>
+<polygon fill="#45526A" points="351,235 356.5,222 345.5,222"/>
+<polyline points="351,195 351,227" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<polygon fill="#45526A" points="351,365 356.5,352 345.5,352"/>
+<polyline points="351,325 351,357" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<polygon fill="#45526A" points="351,551 356.5,538 345.5,538"/>
+<polyline points="351,509 351,543" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="363" y="536.5" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">Да</text>
+<polygon fill="#45526A" points="351,759 356.5,746 345.5,746"/>
+<polyline points="351,717 351,751" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="363" y="744.5" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">Да</text>
+<polygon fill="#45526A" points="351,958 356.5,945 345.5,945"/>
+<polyline points="351,917 351,950" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="363" y="944.0" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">Да</text>
+<polygon fill="#45526A" points="351,1149 356.5,1136 345.5,1136"/>
+<polyline points="351,1108 351,1141" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="363" y="1135.0" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">Да</text>
+<polygon fill="#45526A" points="351,1360 356.5,1347 345.5,1347"/>
+<polyline points="351,1319 351,1352" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="363" y="1346.0" font-size="19" text-anchor="start" font-weight="700" fill="#B73520">Нет</text>
+<polygon fill="#45526A" points="351,1557 356.5,1544 345.5,1544"/>
+<polyline points="351,1518 351,1549" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="363" y="1544.0" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">Да</text>
+<polygon fill="#45526A" points="351,1682 356.5,1669 345.5,1669"/>
+<polyline points="351,1645 351,1674" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<g id="error-0">
+<polygon points="735,391 1158,391 1133,483 710,483" fill="#FFFFFF" stroke="#45526A" stroke-width="2" stroke-linejoin="round"/>
+<text x="934" y="431.2" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">Сообщить, что менять афишу</text>
+<text x="934" y="457.1" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">может только администратор</text>
+</g>
+<polygon fill="#45526A" points="722.5,437 709.5,442.5 709.5,431.5"/>
+<polyline points="641,437 714.5,437" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="655" y="428.5" font-size="19" text-anchor="start" font-weight="700" fill="#B73520">Нет</text>
+<polyline points="1145.5,437 1193,437" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<g id="error-1">
+<polygon points="735,588 1158,588 1133,680 710,680" fill="#FFFFFF" stroke="#45526A" stroke-width="2" stroke-linejoin="round"/>
+<text x="934" y="628.2" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">Попросить исправить время</text>
+<text x="934" y="654.1" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">начала или цену билета</text>
+</g>
+<polygon fill="#45526A" points="722.5,634 709.5,639.5 709.5,628.5"/>
+<polyline points="655,634 714.5,634" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="669" y="625.5" font-size="19" text-anchor="start" font-weight="700" fill="#B73520">Нет</text>
+<polyline points="1145.5,634 1193,634" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="1193" cy="634" r="4.3" fill="#45526A"/>
+<g id="error-2">
+<polygon points="735,792 1158,792 1133,884 710,884" fill="#FFFFFF" stroke="#45526A" stroke-width="2" stroke-linejoin="round"/>
+<text x="934" y="832.2" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">Попросить выбрать</text>
+<text x="934" y="858.1" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">существующие фильм и зал</text>
+</g>
+<polygon fill="#45526A" points="722.5,838 709.5,843.5 709.5,832.5"/>
+<polyline points="641,838 714.5,838" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="655" y="829.5" font-size="19" text-anchor="start" font-weight="700" fill="#B73520">Нет</text>
+<polyline points="1145.5,838 1193,838" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="1193" cy="838" r="4.3" fill="#45526A"/>
+<g id="error-3">
+<polygon points="735,987 1158,987 1133,1079 710,1079" fill="#FFFFFF" stroke="#45526A" stroke-width="2" stroke-linejoin="round"/>
+<text x="934" y="1027.2" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">Сообщить, что сеанс не найден</text>
+<text x="934" y="1053.1" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">или уже начался</text>
+</g>
+<polygon fill="#45526A" points="722.5,1033 709.5,1038.5 709.5,1027.5"/>
+<polyline points="655,1033 714.5,1033" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="669" y="1024.5" font-size="19" text-anchor="start" font-weight="700" fill="#B73520">Нет</text>
+<polyline points="1145.5,1033 1193,1033" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="1193" cy="1033" r="4.3" fill="#45526A"/>
+<g id="error-4">
+<polygon points="735,1188 1158,1188 1133,1280 710,1280" fill="#FFFFFF" stroke="#45526A" stroke-width="2" stroke-linejoin="round"/>
+<text x="934" y="1228.2" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">Менять можно только цену,</text>
+<text x="934" y="1254.1" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">даже если билеты отменены</text>
+</g>
+<polygon fill="#45526A" points="722.5,1234 709.5,1239.5 709.5,1228.5"/>
+<polyline points="655,1234 714.5,1234" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="669" y="1225.5" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">Да</text>
+<polyline points="1145.5,1234 1193,1234" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="1193" cy="1234" r="4.3" fill="#45526A"/>
+<g id="error-5">
+<polygon points="735,1393 1158,1393 1133,1485 710,1485" fill="#FFFFFF" stroke="#45526A" stroke-width="2" stroke-linejoin="round"/>
+<text x="934" y="1433.2" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">Сообщить о пересечении</text>
+<text x="934" y="1459.1" font-size="21" text-anchor="middle" font-weight="400" fill="#192338">с другим сеансом в том же зале</text>
+</g>
+<polygon fill="#45526A" points="722.5,1439 709.5,1444.5 709.5,1433.5"/>
+<polyline points="655,1439 714.5,1439" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="669" y="1430.5" font-size="19" text-anchor="start" font-weight="700" fill="#B73520">Нет</text>
+<polyline points="1145.5,1439 1193,1439" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="1193" cy="1439" r="4.3" fill="#45526A"/>
+<g id="rollback">
+<rect x="727" y="1557" width="414" height="88" rx="0" fill="#F2F5FA" stroke="#45526A" stroke-width="2"/>
+<text x="934" y="1595.0" font-size="22" text-anchor="middle" font-weight="400" fill="#192338">Завершить операцию</text>
+<text x="934" y="1622.0" font-size="22" text-anchor="middle" font-weight="400" fill="#192338">без сохранения изменений</text>
+</g>
+<polygon fill="#45526A" points="1141,1601 1154,1595.5 1154,1606.5"/>
+<polyline points="1193,437 1193,1601 1149,1601" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+<polygon fill="#45526A" points="451,1711 464,1705.5 464,1716.5"/>
+<polyline points="934,1645 934,1711 459,1711" fill="none" stroke="#45526A" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>
