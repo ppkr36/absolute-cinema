@@ -28,13 +28,12 @@ public class CinemaServiceTests : IDisposable
     }
 
     [Fact]
-    public void RegistrationCreatesViewerAndLoginChecksPassword()
+    public void LoginChecksCredentialsAndReturnsRole()
     {
-        var user = service.Register("Саша", " Sasha ", "abc123");
+        var user = service.Login("anna", "cinema123");
         Assert.Equal("Зритель", user.Role.Name);
-        Assert.Equal(user.Id, service.Login("SASHA", "abc123").Id);
-        Assert.Throws<InvalidOperationException>(() => service.Login("sasha", "xyz987"));
-        Assert.Throws<InvalidOperationException>(() => service.Register("Ира", "sasha", "xyz987"));
+        Assert.Throws<InvalidOperationException>(() => service.Login("anna", "wrong"));
+        Assert.Throws<InvalidOperationException>(() => service.Login("unknown", "cinema123"));
     }
 
     [Fact]
@@ -91,13 +90,14 @@ public class CinemaServiceTests : IDisposable
         var hall = service.Halls().First();
         var start = DateTime.Today.AddDays(10).AddHours(12);
 
-        int film = service.AddMovie(admin.Id, "Западный ветер", "Драма", 90);
-        Assert.Throws<InvalidOperationException>(() => service.SaveSession(manager.Id, null, film, hall.Id, start, 350));
-        service.SaveSession(admin.Id, null, film, hall.Id, start, 350);
-        Assert.Throws<InvalidOperationException>(() => service.SaveSession(admin.Id, null, film, hall.Id, start.AddMinutes(-89), 350));
-        Assert.Throws<InvalidOperationException>(() => service.SaveSession(admin.Id, null, film, hall.Id, start.AddMinutes(89), 350));
-        service.SaveSession(admin.Id, null, film, hall.Id, start.AddMinutes(90), 350);
-        Assert.Equal(2, service.Schedule().Count(s => s.MovieId == film));
+        var film = service.Movies().First();
+        var end = start.AddMinutes(film.Duration);
+        Assert.Throws<InvalidOperationException>(() => service.SaveSession(manager.Id, null, film.Id, hall.Id, start, 350));
+        service.SaveSession(admin.Id, null, film.Id, hall.Id, start, 350);
+        Assert.Throws<InvalidOperationException>(() => service.SaveSession(admin.Id, null, film.Id, hall.Id, start.AddMinutes(-1), 350));
+        Assert.Throws<InvalidOperationException>(() => service.SaveSession(admin.Id, null, film.Id, hall.Id, end.AddMinutes(-1), 350));
+        service.SaveSession(admin.Id, null, film.Id, hall.Id, end, 350);
+        Assert.Equal(2, service.Schedule().Count(s => s.HallId == hall.Id && s.StartsAt.Date == start.Date));
     }
 
     [Fact]

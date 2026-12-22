@@ -5,15 +5,13 @@ namespace Cinema.Data;
 public static class Catalog
 {
     public static List<Session> Filter(IEnumerable<Session> sessions, string search,
-        string? genre, DateTime? day, string sort)
+        string? genre, string sort)
     {
         search = search.Trim();
         if (search.Length > 0)
             sessions = sessions.Where(s => s.Movie.Title.Contains(search, StringComparison.OrdinalIgnoreCase));
         if (!string.IsNullOrWhiteSpace(genre) && genre != "Все жанры")
             sessions = sessions.Where(s => s.Movie.Genre.Name == genre);
-        if (day.HasValue)
-            sessions = sessions.Where(s => s.StartsAt.Date == day.Value.Date);
 
         var sorted = sort switch
         {

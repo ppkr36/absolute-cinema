@@ -1,44 +1,23 @@
 <Window x:Class="Cinema.Views.SessionWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Style="{StaticResource {x:Type Window}}" Title="Новый сеанс" Width="480" SizeToContent="Height" Language="ru-RU"
-        WindowStartupLocation="CenterOwner" ResizeMode="NoResize" ShowInTaskbar="False">
-    <StackPanel Margin="28,22,28,26">
-        <TextBlock Text="{Binding Title, RelativeSource={RelativeSource AncestorType=Window}}"
-                   Style="{StaticResource Title}"/>
-        <TextBlock Text="Если на сеанс уже оформляли билеты, можно изменить только цену."
-                   Style="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,6,0,6"/>
-
-        <TextBlock Text="Фильм" FontWeight="SemiBold" Margin="0,14,0,6"/>
-        <ComboBox x:Name="MovieBox" DisplayMemberPath="Title" SelectedValuePath="Id"
-                  AutomationProperties.Name="Фильм"/>
-        <TextBlock Text="Зал" FontWeight="SemiBold" Margin="0,14,0,6"/>
-        <ComboBox x:Name="HallBox" DisplayMemberPath="Name" SelectedValuePath="Id"
-                  AutomationProperties.Name="Зал"/>
-        <Grid Margin="0,14,0,0">
-            <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="3*"/>
-                <ColumnDefinition Width="16"/>
-                <ColumnDefinition Width="2*"/>
-            </Grid.ColumnDefinitions>
-            <StackPanel>
-                <TextBlock Text="Дата" FontWeight="SemiBold" Margin="0,0,0,6"/>
-                <DatePicker x:Name="Day" DateValidationError="Day_DateValidationError"
-                            AutomationProperties.Name="Дата сеанса"/>
-            </StackPanel>
-            <StackPanel Grid.Column="2">
-                <TextBlock Text="Время, чч:мм" FontWeight="SemiBold" Margin="0,0,0,6"/>
-                <TextBox x:Name="StartTime" MaxLength="5" AutomationProperties.Name="Время начала"/>
-            </StackPanel>
-        </Grid>
-        <TextBlock Text="Цена билета, ₽" FontWeight="SemiBold" Margin="0,14,0,6"/>
-        <TextBox x:Name="PriceBox" MaxLength="6" AutomationProperties.Name="Цена билета"/>
-
-        <TextBlock x:Name="ErrorText" Style="{StaticResource Error}" Margin="0,10,0,10"/>
-        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
-            <Button Content="Отмена" IsCancel="True" Margin="0,0,10,0"/>
-            <Button x:Name="SaveButton" Content="Добавить сеанс" Style="{StaticResource Primary}"
-                    IsDefault="True" Click="Save_Click"/>
+        Title="Добавить сеанс" Width="335" SizeToContent="Height" Language="ru-RU"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <StackPanel Margin="12">
+        <TextBlock Text="Фильм"/>
+        <ComboBox x:Name="MovieBox" DisplayMemberPath="Title" SelectedValuePath="Id" Margin="0,3,0,8"/>
+        <TextBlock Text="Зал"/>
+        <ComboBox x:Name="HallBox" DisplayMemberPath="Name" SelectedValuePath="Id" Margin="0,3,0,8"/>
+        <TextBlock Text="Дата"/>
+        <DatePicker x:Name="Day" Margin="0,3,0,8" DateValidationError="DateError"/>
+        <TextBlock Text="Время (чч:мм)"/>
+        <TextBox x:Name="StartTime" Margin="0,3,0,8" Height="23"/>
+        <TextBlock Text="Цена, руб."/>
+        <TextBox x:Name="PriceBox" Margin="0,3,0,8" Height="23"/>
+        <TextBlock x:Name="ErrorText" Foreground="Red" TextWrapping="Wrap"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">
+            <Button Content="Сохранить" x:Name="SaveButton" Width="90" Height="25" Click="Save_Click" IsDefault="True"/>
+            <Button Content="Отмена" Width="90" Margin="5,0,0,0" IsCancel="True"/>
         </StackPanel>
     </StackPanel>
 </Window>

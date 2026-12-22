@@ -1,6 +1,6 @@
-using System.Globalization;
-using System.Windows;
 using Cinema.Data;
+using System.Windows;
+using System.Windows.Controls;
 
 namespace Cinema.Views;
 
@@ -10,26 +10,18 @@ public partial class DatabaseWindow : Window
     {
         InitializeComponent();
         MaxWidth = SystemParameters.WorkArea.Width;
-        MaxHeight = SystemParameters.WorkArea.Height;
-
         var info = new DatabaseInfo(path);
         DataContext = info;
-        var source = (info.Journal.Count, info.Journal.Sum(o => o.SeatCount),
-            info.Journal.Sum(o => o.SeatCount * o.Price));
-        var result = (info.Tickets.Select(t => t.OrderId).Distinct().Count(), info.Tickets.Count,
-            info.Tickets.Sum(t => t.Price));
-        SourceTotal.Text = Totals(source);
-        ResultTotal.Text = Totals(result);
-        if (source != result)
-        {
-            ResultTotal.Text += "   ·   Итоги не совпадают";
-            ResultTotal.Style = (Style)FindResource("Error");
-        }
+        Connection.Text = $"Подключено к SQLite {info.Version}, файл {info.FileName}";
+        Connection.ToolTip = info.FilePath;
+        Totals.Text = $"В журнале заказов {info.Journal.Count}, билетов {info.Journal.Sum(o => o.SeatCount)}, сумма {info.Journal.Sum(o => o.SeatCount * o.Price)} руб.\n" +
+            $"В базе заказов {info.Tickets.Select(t => t.OrderId).Distinct().Count()}, билетов {info.Tickets.Count}, сумма {info.Tickets.Sum(t => t.Price)} руб.";
     }
 
-    private static string Totals((int Orders, int Tickets, int Amount) data)
+    private void ColumnCreated(object sender, DataGridAutoGeneratingColumnEventArgs e)
     {
-        var sum = data.Amount.ToString("N0", CultureInfo.GetCultureInfo("ru-RU"));
-        return $"Заказов {data.Orders}     ·     Билетов {data.Tickets}     ·     Сумма {sum} ₽";
+        if (e.PropertyName == "SeatCount") e.Cancel = true;
+        if (e.PropertyName is "Film" or "Name" or "Start" or "StartsAt" or "CreatedAt" or "Status" or "Genre")
+            e.Column.Width = DataGridLength.Auto;
     }
 }

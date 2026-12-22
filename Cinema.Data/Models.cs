@@ -44,6 +44,7 @@ public class Seat
     public Hall Hall { get; set; } = null!;
     public int Row { get; set; }
     public int Number { get; set; }
+    public string Place => $"Ряд {Row}, место {Number}";
 }
 
 public class Session

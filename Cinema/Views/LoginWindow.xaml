@@ -1,22 +1,17 @@
 <Window x:Class="Cinema.Views.LoginWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Style="{StaticResource {x:Type Window}}" Title="Вход" Width="410" SizeToContent="Height" ResizeMode="NoResize"
-        WindowStartupLocation="CenterOwner" ShowInTaskbar="False" FocusManager.FocusedElement="{Binding ElementName=Login}">
-    <StackPanel Margin="28">
-        <TextBlock Text="{Binding Title, RelativeSource={RelativeSource AncestorType=Window}}" Style="{StaticResource Title}"/>
-        <StackPanel x:Name="NamePanel" Visibility="Collapsed">
-            <TextBlock Text="Имя" Margin="0,18,0,6"/>
-            <TextBox x:Name="FullName" MaxLength="60"/>
+        Title="Вход" Width="305" SizeToContent="Height" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner" FocusManager.FocusedElement="{Binding ElementName=Login}">
+    <StackPanel Margin="12">
+        <TextBlock Text="Логин"/>
+        <TextBox x:Name="Login" Margin="0,3,0,8" Height="24"/>
+        <TextBlock Text="Пароль"/>
+        <PasswordBox x:Name="Password" Margin="0,3,0,8" Height="24"/>
+        <TextBlock x:Name="ErrorText" Foreground="Red" TextWrapping="Wrap"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">
+            <Button x:Name="Submit" Content="Войти" Click="Submit_Click" IsDefault="True" Width="85" Height="25"/>
+            <Button IsCancel="True" Content="Отмена" Width="85" Margin="5,0,0,0"/>
         </StackPanel>
-        <TextBlock Text="Логин" Margin="0,18,0,6"/>
-        <TextBox x:Name="Login" MaxLength="30"/>
-        <TextBlock Text="Пароль" Margin="0,14,0,6"/>
-        <PasswordBox x:Name="Password" MaxLength="128"/>
-        <TextBlock x:Name="Hint" Text="Не меньше 6 символов" Style="{StaticResource Muted}" Margin="0,6,0,0" Visibility="Collapsed"/>
-        <TextBlock x:Name="ErrorText" Style="{StaticResource Error}" Margin="0,8,0,8"/>
-        <Button x:Name="Submit" Style="{StaticResource Primary}" Content="Войти" Click="Submit_Click" IsDefault="True"/>
-        <Button x:Name="SwitchMode" Style="{StaticResource LinkButton}" Content="Создать аккаунт" Click="Switch_Click" Margin="0,6,0,0"/>
-        <Button IsCancel="True" Content="Закрыть" Height="0" IsTabStop="False"/>
     </StackPanel>
 </Window>

@@ -24,16 +24,16 @@ public class CatalogTests
     [Fact]
     public void SearchIgnoresCaseAndSpaces()
     {
-        var result = Catalog.Filter(sessions, "  МАЯк ", null, null, "По времени");
+        var result = Catalog.Filter(sessions, "  МАЯк ", null, "По времени");
         Assert.Equal(new[] { 1, 3 }, result.Select(s => s.Id));
     }
 
     [Fact]
-    public void GenreAndDateApplyTogether()
+    public void GenreAndSearchApplyTogether()
     {
-        var result = Catalog.Filter(sessions, "", "Драма", day, "По времени");
-        Assert.Equal(1, Assert.Single(result).Id);
-        Assert.Empty(Catalog.Filter(sessions, "Маяк", "Мультфильм", null, "По времени"));
+        var result = Catalog.Filter(sessions, "", "Мультфильм", "По времени");
+        Assert.Equal(2, Assert.Single(result).Id);
+        Assert.Empty(Catalog.Filter(sessions, "Маяк", "Мультфильм", "По времени"));
     }
 
     [Theory]
@@ -43,7 +43,7 @@ public class CatalogTests
     [InlineData("По названию", 2, 1, 3)]
     public void SortReturnsAllSessionsInRequestedOrder(string sort, int first, int second, int third)
     {
-        var result = Catalog.Filter(sessions, "", "Все жанры", null, sort);
+        var result = Catalog.Filter(sessions, "", "Все жанры", sort);
         Assert.Equal(new[] { first, second, third }, result.Select(s => s.Id));
     }
 }

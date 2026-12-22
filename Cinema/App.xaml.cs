@@ -11,6 +11,14 @@ public partial class App : Application
     {
         base.OnStartup(e);
         CultureInfo.CurrentCulture = new CultureInfo("ru-RU");
+        DispatcherUnhandledException += (sender, args) =>
+        {
+            if (args.Exception is System.Data.Common.DbException or Microsoft.EntityFrameworkCore.DbUpdateException)
+            {
+                args.Handled = true;
+                MessageBox.Show("Не удалось выполнить запрос. Проверьте доступ к базе и обновите данные.", "Ошибка");
+            }
+        };
         try
         {
             string folder = Path.Combine(Environment.GetFolderPath(

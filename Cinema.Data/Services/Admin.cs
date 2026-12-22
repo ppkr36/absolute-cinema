@@ -36,43 +36,12 @@ public partial class CinemaService
         transaction.Commit();
     }
 
-    private static void RequireAdmin(CinemaDb db, int userId)
-    {
-        if (RoleOf(db, userId) != "Администратор")
-            throw new InvalidOperationException("Изменить афишу может только администратор.");
-    }
-
-    public int AddMovie(int userId, string title, string genre, int duration)
-    {
-        using var db = new CinemaDb(path);
-        using var transaction = db.Database.BeginTransaction();
-        RequireAdmin(db, userId);
-
-        title = title.Trim();
-        genre = genre.Trim();
-        if (title.Length is < 1 or > 100)
-            throw new InvalidOperationException("Введите название фильма длиной до 100 символов.");
-        if (genre.Length is < 1 or > 40)
-            throw new InvalidOperationException("Введите жанр длиной до 40 символов.");
-        if (duration is < 1 or > 600)
-            throw new InvalidOperationException("Укажите длительность от 1 до 600 минут.");
-
-        if (db.Movies.Select(m => m.Title).AsEnumerable().Contains(title, StringComparer.OrdinalIgnoreCase))
-            throw new InvalidOperationException("Фильм с таким названием уже есть.");
-        var existing = db.Genres.AsEnumerable()
-            .FirstOrDefault(g => g.Name.Equals(genre, StringComparison.OrdinalIgnoreCase));
-        var movie = new Movie { Title = title, Duration = duration, Genre = existing ?? new Genre { Name = genre } };
-        db.Movies.Add(movie);
-        db.SaveChanges();
-        transaction.Commit();
-        return movie.Id;
-    }
-
     public int SaveSession(int userId, int? id, int movieId, int hallId, DateTime startsAt, int price)
     {
         using var db = new CinemaDb(path);
         using var transaction = db.Database.BeginTransaction();
-        RequireAdmin(db, userId);
+        if (RoleOf(db, userId) != "Администратор")
+            throw new InvalidOperationException("Изменить афишу может только администратор.");
         if (startsAt <= DateTime.Now)
             throw new InvalidOperationException("Выберите время начала в будущем.");
         if (price is < 1 or > 100000)
