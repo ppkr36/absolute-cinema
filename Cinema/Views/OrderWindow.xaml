@@ -5,10 +5,27 @@
         WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
     <StackPanel Margin="12">
         <TextBlock x:Name="OrderInfo" TextWrapping="Wrap" Margin="0,0,0,8"/>
+        <StackPanel x:Name="OrderFields" Visibility="Collapsed">
+            <TextBlock Text="Покупатель"/>
+            <ComboBox x:Name="CustomerBox" DisplayMemberPath="DisplayName" SelectedValuePath="Id" Margin="0,3,0,8"/>
+            <TextBlock Text="Дата заказа"/>
+            <DatePicker x:Name="OrderDay" Margin="0,3,0,8" DateValidationError="DateError"/>
+            <TextBlock Text="Время заказа (чч:мм)"/>
+            <TextBox x:Name="OrderTime" MaxLength="5" Margin="0,3,0,8" Height="23"/>
+        </StackPanel>
         <TextBlock Text="Статус"/>
         <ComboBox x:Name="StatusBox" Margin="0,3,0,8"/>
+        <StackPanel x:Name="TicketsPanel" Visibility="Collapsed">
+            <TextBlock x:Name="TicketInfo"/>
+            <ListBox x:Name="TicketList" Height="80" Margin="0,3,0,5"/>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                <Button Content="Добавить" Width="90" Height="25" Click="Ticket_Click"/>
+                <Button x:Name="EditTicket" Content="Изменить" Width="90" Margin="5,0,0,0" Click="Ticket_Click"/>
+                <Button x:Name="RemoveTicket" Content="Убрать" Width="90" Margin="5,0,0,0" Click="RemoveTicket_Click"/>
+            </StackPanel>
+        </StackPanel>
         <TextBlock Text="Примечание"/>
-        <TextBox x:Name="NoteBox" MaxLength="500" Height="80" TextWrapping="Wrap"
+        <TextBox x:Name="NoteBox" MaxLength="500" Height="55" TextWrapping="Wrap"
                  VerticalScrollBarVisibility="Auto" Margin="0,3,0,8"/>
         <TextBlock x:Name="ErrorText" Foreground="Red" TextWrapping="Wrap"/>
         <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">

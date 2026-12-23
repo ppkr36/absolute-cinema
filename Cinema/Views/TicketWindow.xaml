@@ -1,0 +1,29 @@
+<Window x:Class="Cinema.Views.TicketWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавить билет" Width="335" SizeToContent="Height" Language="ru-RU"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <StackPanel Margin="12">
+        <TextBlock Text="Сеанс"/>
+        <ComboBox x:Name="SessionBox" SelectedValuePath="Id" Margin="0,3,0,8" SelectionChanged="SessionChanged">
+            <ComboBox.ItemTemplate>
+                <DataTemplate>
+                    <TextBlock>
+                        <Run Text="{Binding StartsAt, Mode=OneWay, StringFormat='dd.MM.yyyy HH:mm'}"/>
+                        <Run Text="{Binding Movie.Title, Mode=OneWay}"/>
+                        <Run Text="{Binding Hall.Name, Mode=OneWay, StringFormat='({0})'}"/>
+                    </TextBlock>
+                </DataTemplate>
+            </ComboBox.ItemTemplate>
+        </ComboBox>
+        <TextBlock Text="Место"/>
+        <ComboBox x:Name="SeatBox" DisplayMemberPath="Place" SelectedValuePath="Id" Margin="0,3,0,8"/>
+        <TextBlock Text="Цена, руб."/>
+        <TextBox x:Name="PriceBox" MaxLength="6" Margin="0,3,0,8" Height="23"/>
+        <TextBlock x:Name="ErrorText" Foreground="Red" TextWrapping="Wrap"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">
+            <Button Content="Сохранить" Width="90" Height="25" Click="Save_Click" IsDefault="True"/>
+            <Button Content="Отмена" Width="90" Margin="5,0,0,0" IsCancel="True"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

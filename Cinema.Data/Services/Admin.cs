@@ -12,12 +12,26 @@ public partial class CinemaService
         if (role != "Администратор" && role != "Менеджер")
             throw new InvalidOperationException("Изменить заказ может только сотрудник.");
 
-        var order = db.Orders.Include(o => o.Tickets).SingleOrDefault(o => o.Id == orderId);
-        if (order == null)
-            throw new InvalidOperationException("Заказ не найден.");
+        var order = LoadOrder(db, orderId);
+        if (status == "Новый" && order.Status != "Новый")
+            throw new InvalidOperationException("Статус заказа изменился. Обновите список заказов.");
+        SetOrderState(order, role, status, note);
+        db.SaveChanges();
+        transaction.Commit();
+    }
+
+    private static Order LoadOrder(CinemaDb db, int orderId)
+    {
+        var order = db.Orders.Include(o => o.Tickets).SingleOrDefault(o => o.Id == orderId)
+            ?? throw new InvalidOperationException("Заказ не найден.");
         if (order.Status == "Отменён")
             throw new InvalidOperationException("Отменённый заказ нельзя изменить.");
-        if (status != order.Status && status != "Подтверждён" && status != "Отменён")
+        return order;
+    }
+
+    private static void SetOrderState(Order order, string role, string status, string note)
+    {
+        if (status is not ("Новый" or "Подтверждён" or "Отменён"))
             throw new InvalidOperationException("Недопустимый статус заказа.");
         if (note.Trim().Length > 500)
             throw new InvalidOperationException("В примечании должно быть не больше 500 символов.");
@@ -32,8 +46,6 @@ public partial class CinemaService
 
         order.Status = status;
         order.Note = note.Trim();
-        db.SaveChanges();
-        transaction.Commit();
     }
 
     public int SaveSession(int userId, int? id, int movieId, int hallId, DateTime startsAt, int price)

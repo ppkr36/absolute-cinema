@@ -212,14 +212,22 @@ public partial class MainWindow : Window
         if (user?.Role.Name is not ("Менеджер" or "Администратор")) return;
         if (Orders.SelectedItem is not Order order || order.Status == "Отменён") return;
 
-        var window = new OrderWindow(service, user, order, Note.Text) { Owner = this };
-        if (window.ShowDialog() == true) OrderSaved(order.Id);
+        try
+        {
+            var window = new OrderWindow(service, user, order, Note.Text) { Owner = this };
+            if (window.ShowDialog() == true) OrderSaved(order.Id);
+        }
+        catch (InvalidOperationException error)
+        {
+            StatusText.Text = error.Message;
+        }
     }
 
     private void OrderSaved(int orderId)
     {
         Refresh();
         Orders.SelectedItem = Orders.Items.Cast<Order>().First(o => o.Id == orderId);
+        Orders.ScrollIntoView(Orders.SelectedItem);
         StatusText.Text = $"Заказ № {orderId} сохранён.";
     }
 

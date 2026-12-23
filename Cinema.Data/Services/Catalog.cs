@@ -55,9 +55,10 @@ public partial class CinemaService
         return db.Seats.Where(s => s.HallId == hallId).OrderBy(s => s.Row).ThenBy(s => s.Number).ToList();
     }
 
-    public HashSet<int> Taken(int sessionId)
+    public HashSet<int> Taken(int sessionId, int exceptOrderId = 0)
     {
         using var db = new CinemaDb(path);
-        return db.Tickets.Where(t => t.SessionId == sessionId && t.IsActive).Select(t => t.SeatId).ToHashSet();
+        return db.Tickets.Where(t => t.SessionId == sessionId && t.IsActive && t.OrderId != exceptOrderId)
+            .Select(t => t.SeatId).ToHashSet();
     }
 }
