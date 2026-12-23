@@ -207,6 +207,22 @@ public partial class MainWindow : Window
             $"{t.Seat.Place}, {t.Price} руб.");
     }
 
+    private void EditOrder_Click(object sender, RoutedEventArgs e)
+    {
+        if (user?.Role.Name is not ("Менеджер" or "Администратор")) return;
+        if (Orders.SelectedItem is not Order order || order.Status == "Отменён") return;
+
+        var window = new OrderWindow(service, user, order, Note.Text) { Owner = this };
+        if (window.ShowDialog() == true) OrderSaved(order.Id);
+    }
+
+    private void OrderSaved(int orderId)
+    {
+        Refresh();
+        Orders.SelectedItem = Orders.Items.Cast<Order>().First(o => o.Id == orderId);
+        StatusText.Text = $"Заказ № {orderId} сохранён.";
+    }
+
     private void UpdateOrder_Click(object sender, RoutedEventArgs e)
     {
         if (user == null || Orders.SelectedItem is not Order order) return;
@@ -222,9 +238,7 @@ public partial class MainWindow : Window
         try
         {
             service.UpdateOrder(user.Id, order.Id, status, Note.Text);
-            Refresh();
-            Orders.SelectedItem = Orders.Items.Cast<Order>().First(o => o.Id == order.Id);
-            StatusText.Text = $"Заказ № {order.Id} сохранён.";
+            OrderSaved(order.Id);
         }
         catch (InvalidOperationException error)
         {

@@ -76,6 +76,7 @@
                         <ListBox x:Name="OrderTickets" Height="65"/>
                         <DockPanel x:Name="StaffPanel" Margin="0,8,0,0">
                             <Button x:Name="CancelOrder" Content="Отменить заказ" DockPanel.Dock="Right" Width="110" Margin="5,0,0,0" Click="UpdateOrder_Click"/>
+                            <Button x:Name="EditOrderButton" Content="Изменить заказ" DockPanel.Dock="Right" Width="110" Margin="5,0,0,0" Click="EditOrder_Click"/>
                             <Button x:Name="ConfirmOrder" Content="Подтвердить" DockPanel.Dock="Right" Width="95" Margin="5,0,0,0" Click="UpdateOrder_Click"/>
                             <Button Content="Сохранить" DockPanel.Dock="Right" Width="85" Margin="5,0,0,0" Click="UpdateOrder_Click"/>
                             <Label Content="Примечание"/>
