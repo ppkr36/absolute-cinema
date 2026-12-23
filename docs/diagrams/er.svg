@@ -1,237 +1,131 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1150" viewBox="0 0 1280 1150" font-family="Arial, sans-serif">
-<title>Связи таблиц кинотеатра</title>
-<desc>Absolute Cinema   /   SQLite</desc>
-<rect x="0" y="0" width="1280" height="1150" rx="0" fill="#fff" stroke="none" stroke-width="1.5"/>
-<g id="heading">
-<rect x="42" y="35" width="7" height="37" rx="0" fill="#DE472C" stroke="none" stroke-width="1.5"/>
-<text x="66" y="64.9" font-size="35" text-anchor="start" font-weight="700" fill="#192338">Связи таблиц кинотеатра</text>
-<text x="1238" y="61.5" font-size="19" text-anchor="end" font-weight="700" fill="#52617A">Absolute Cinema   /   SQLite</text>
-<rect x="42" y="99" width="1196" height="1.5" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
+<svg content="&lt;mxfile host=&quot;app.diagrams.net&quot;&gt;&lt;diagram id=&quot;cinema-er&quot; name=&quot;Cinema&quot;&gt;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&lt;/diagram&gt;&lt;/mxfile&gt;" xmlns="http://www.w3.org/2000/svg" width="822" height="614" viewBox="0 0 822 614" font-family="Arial, sans-serif">
+<title>ER-диаграмма базы данных кинотеатра</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<g stroke="#333333" fill="none" stroke-width="1.2" stroke-linejoin="miter">
+<g id="Users-RoleId-link"><title>Roles.Id — Users.RoleId</title><path d="M254 126 L279 126 L279 162 L304 162"/></g>
+<g id="Orders-UserId-link"><title>Users.Id — Orders.UserId</title><path d="M474 66 L520 66 L520 114 L566 114"/></g>
+<g id="Movies-GenreId-link"><title>Genres.Id — Movies.GenreId</title><path d="M74 498 L24 498 L24 344 L58 344"/></g>
+<g id="Sessions-MovieId-link"><title>Movies.Id — Sessions.MovieId</title><path d="M228 296 L326 296"/></g>
+<g id="Sessions-HallId-link"><title>Halls.Id — Sessions.HallId</title><path d="M310 530 L276 530 L276 320 L326 320"/></g>
+<g id="Tickets-OrderId-link"><title>Orders.Id — Tickets.OrderId</title><path d="M736 90 L798 90 L798 330 L764 330"/></g>
+<g id="Tickets-SessionId-link"><title>Sessions.Id — Tickets.SessionId</title><path d="M496 272 L545 272 L545 354 L594 354"/></g>
+<g id="Tickets-SeatId-link"><title>Seats.Id — Tickets.SeatId</title><path d="M740 506 L798 506 L798 378 L764 378"/></g>
+<g id="Seats-HallId-link"><title>Halls.Id — Seats.HallId</title><path d="M480 530 L570 530"/></g>
 </g>
-<g id="Roles">
-<rect x="42" y="185" width="326" height="120" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
-<rect x="42" y="185" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
-<text x="59" y="218.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Roles</text>
-<text x="352" y="216.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Роли</text>
-<rect x="43" y="237" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
-<text x="70" y="259.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
-<text x="98" y="260.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
-<text x="352" y="259.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="43" y="271" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="98" y="294.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Name</text>
-<text x="352" y="293.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+<g id="Roles" transform="translate(84 84)">
+<rect width="170" height="78" fill="#fff"/>
+<rect width="170" height="30" fill="#f1f1f1"/>
+<rect width="170" height="78" fill="none" stroke="#333333" stroke-width="1.2"/>
+<path d="M0 30H170 M0 54H170" fill="none" stroke="#333333" stroke-width="1"/>
+<text x="85" y="20.6" font-size="16" text-anchor="middle" fill="#111111" font-weight="bold">Roles</text>
+<text x="18" y="46.2" font-size="12" text-anchor="middle" fill="#404040" font-weight="bold">PK</text>
+<text x="42" y="47.25" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Id</text>
+<text x="42" y="71.25" font-size="15" text-anchor="start" fill="#111111">Name</text>
 </g>
-<g id="Users">
-<rect x="477" y="151" width="326" height="222" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
-<rect x="477" y="151" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
-<text x="494" y="184.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Users</text>
-<text x="787" y="182.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Пользователи</text>
-<rect x="478" y="203" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
-<text x="505" y="225.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
-<text x="533" y="226.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
-<text x="787" y="225.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="478" y="237" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
-<rect x="478" y="237" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="505" y="259.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
-<text x="533" y="260.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">RoleId</text>
-<text x="787" y="259.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="478" y="271" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="533" y="294.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Name</text>
-<text x="787" y="293.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
-<rect x="478" y="305" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="533" y="328.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Login</text>
-<text x="787" y="327.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
-<rect x="478" y="339" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="533" y="362.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">PasswordHash</text>
-<text x="787" y="361.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+<g id="Users" transform="translate(304 24)">
+<rect width="170" height="150" fill="#fff"/>
+<rect width="170" height="30" fill="#f1f1f1"/>
+<rect width="170" height="150" fill="none" stroke="#333333" stroke-width="1.2"/>
+<path d="M0 30H170 M0 54H170" fill="none" stroke="#333333" stroke-width="1"/>
+<text x="85" y="20.6" font-size="16" text-anchor="middle" fill="#111111" font-weight="bold">Users</text>
+<text x="18" y="46.2" font-size="12" text-anchor="middle" fill="#404040" font-weight="bold">PK</text>
+<text x="42" y="47.25" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Id</text>
+<text x="42" y="71.25" font-size="15" text-anchor="start" fill="#111111">Name</text>
+<text x="42" y="95.25" font-size="15" text-anchor="start" fill="#111111">Login</text>
+<text x="42" y="119.25" font-size="15" text-anchor="start" fill="#111111">PasswordHash</text>
+<text x="18" y="142.2" font-size="12" text-anchor="middle" fill="#404040">FK</text>
+<text x="42" y="143.25" font-size="15" text-anchor="start" fill="#111111">RoleId</text>
 </g>
-<g id="Orders">
-<rect x="912" y="151" width="326" height="222" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
-<rect x="912" y="151" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
-<text x="929" y="184.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Orders</text>
-<text x="1222" y="182.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Заказы</text>
-<rect x="913" y="203" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
-<text x="940" y="225.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
-<text x="968" y="226.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
-<text x="1222" y="225.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="913" y="237" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
-<rect x="913" y="237" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="940" y="259.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
-<text x="968" y="260.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">UserId</text>
-<text x="1222" y="259.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="913" y="271" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="968" y="294.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">CreatedAt</text>
-<text x="1222" y="293.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
-<rect x="913" y="305" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="968" y="328.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Status</text>
-<text x="1222" y="327.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
-<rect x="913" y="339" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="968" y="362.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Note</text>
-<text x="1222" y="361.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+<g id="Orders" transform="translate(566 48)">
+<rect width="170" height="150" fill="#fff"/>
+<rect width="170" height="30" fill="#f1f1f1"/>
+<rect width="170" height="150" fill="none" stroke="#333333" stroke-width="1.2"/>
+<path d="M0 30H170 M0 54H170" fill="none" stroke="#333333" stroke-width="1"/>
+<text x="85" y="20.6" font-size="16" text-anchor="middle" fill="#111111" font-weight="bold">Orders</text>
+<text x="18" y="46.2" font-size="12" text-anchor="middle" fill="#404040" font-weight="bold">PK</text>
+<text x="42" y="47.25" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Id</text>
+<text x="18" y="70.2" font-size="12" text-anchor="middle" fill="#404040">FK</text>
+<text x="42" y="71.25" font-size="15" text-anchor="start" fill="#111111">UserId</text>
+<text x="42" y="95.25" font-size="15" text-anchor="start" fill="#111111">CreatedAt</text>
+<text x="42" y="119.25" font-size="15" text-anchor="start" fill="#111111">Status</text>
+<text x="42" y="143.25" font-size="15" text-anchor="start" fill="#111111">Note</text>
 </g>
-<g id="Movies">
-<rect x="42" y="485" width="326" height="188" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
-<rect x="42" y="485" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
-<text x="59" y="518.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Movies</text>
-<text x="352" y="516.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Фильмы</text>
-<rect x="43" y="537" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
-<text x="70" y="559.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
-<text x="98" y="560.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
-<text x="352" y="559.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="43" y="571" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
-<rect x="43" y="571" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="70" y="593.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
-<text x="98" y="594.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">GenreId</text>
-<text x="352" y="593.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="43" y="605" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="98" y="628.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Title</text>
-<text x="352" y="627.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
-<rect x="43" y="639" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="98" y="662.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Duration</text>
-<text x="352" y="661.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<g id="Movies" transform="translate(58 254)">
+<rect width="170" height="126" fill="#fff"/>
+<rect width="170" height="30" fill="#f1f1f1"/>
+<rect width="170" height="126" fill="none" stroke="#333333" stroke-width="1.2"/>
+<path d="M0 30H170 M0 54H170" fill="none" stroke="#333333" stroke-width="1"/>
+<text x="85" y="20.6" font-size="16" text-anchor="middle" fill="#111111" font-weight="bold">Movies</text>
+<text x="18" y="46.2" font-size="12" text-anchor="middle" fill="#404040" font-weight="bold">PK</text>
+<text x="42" y="47.25" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Id</text>
+<text x="42" y="71.25" font-size="15" text-anchor="start" fill="#111111">Title</text>
+<text x="18" y="94.2" font-size="12" text-anchor="middle" fill="#404040">FK</text>
+<text x="42" y="95.25" font-size="15" text-anchor="start" fill="#111111">GenreId</text>
+<text x="42" y="119.25" font-size="15" text-anchor="start" fill="#111111">Duration</text>
 </g>
-<g id="Sessions">
-<rect x="477" y="485" width="326" height="222" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
-<rect x="477" y="485" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
-<text x="494" y="518.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Sessions</text>
-<text x="787" y="516.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Сеансы</text>
-<rect x="478" y="537" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
-<text x="505" y="559.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
-<text x="533" y="560.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
-<text x="787" y="559.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="478" y="571" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
-<rect x="478" y="571" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="505" y="593.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
-<text x="533" y="594.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">MovieId</text>
-<text x="787" y="593.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="478" y="605" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
-<rect x="478" y="605" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="505" y="627.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
-<text x="533" y="628.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">HallId</text>
-<text x="787" y="627.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="478" y="639" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="533" y="662.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">StartsAt</text>
-<text x="787" y="661.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
-<rect x="478" y="673" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="533" y="696.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Price</text>
-<text x="787" y="695.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<g id="Sessions" transform="translate(326 230)">
+<rect width="170" height="150" fill="#fff"/>
+<rect width="170" height="30" fill="#f1f1f1"/>
+<rect width="170" height="150" fill="none" stroke="#333333" stroke-width="1.2"/>
+<path d="M0 30H170 M0 54H170" fill="none" stroke="#333333" stroke-width="1"/>
+<text x="85" y="20.6" font-size="16" text-anchor="middle" fill="#111111" font-weight="bold">Sessions</text>
+<text x="18" y="46.2" font-size="12" text-anchor="middle" fill="#404040" font-weight="bold">PK</text>
+<text x="42" y="47.25" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Id</text>
+<text x="18" y="70.2" font-size="12" text-anchor="middle" fill="#404040">FK</text>
+<text x="42" y="71.25" font-size="15" text-anchor="start" fill="#111111">MovieId</text>
+<text x="18" y="94.2" font-size="12" text-anchor="middle" fill="#404040">FK</text>
+<text x="42" y="95.25" font-size="15" text-anchor="start" fill="#111111">HallId</text>
+<text x="42" y="119.25" font-size="15" text-anchor="start" fill="#111111">StartsAt</text>
+<text x="42" y="143.25" font-size="15" text-anchor="start" fill="#111111">Price</text>
 </g>
-<g id="Tickets">
-<rect x="912" y="468" width="326" height="256" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
-<rect x="912" y="468" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
-<text x="929" y="501.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Tickets</text>
-<text x="1222" y="499.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Билеты</text>
-<rect x="913" y="520" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
-<text x="940" y="542.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
-<text x="968" y="543.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
-<text x="1222" y="542.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="913" y="554" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
-<rect x="913" y="554" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="940" y="576.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
-<text x="968" y="577.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">OrderId</text>
-<text x="1222" y="576.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="913" y="588" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
-<rect x="913" y="588" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="940" y="610.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
-<text x="968" y="611.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">SessionId</text>
-<text x="1222" y="610.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="913" y="622" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
-<rect x="913" y="622" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="940" y="644.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
-<text x="968" y="645.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">SeatId</text>
-<text x="1222" y="644.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="913" y="656" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="968" y="679.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Price</text>
-<text x="1222" y="678.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="913" y="690" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="968" y="713.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">IsActive</text>
-<text x="1222" y="712.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<g id="Tickets" transform="translate(594 264)">
+<rect width="170" height="174" fill="#fff"/>
+<rect width="170" height="30" fill="#f1f1f1"/>
+<rect width="170" height="174" fill="none" stroke="#333333" stroke-width="1.2"/>
+<path d="M0 30H170 M0 54H170" fill="none" stroke="#333333" stroke-width="1"/>
+<text x="85" y="20.6" font-size="16" text-anchor="middle" fill="#111111" font-weight="bold">Tickets</text>
+<text x="18" y="46.2" font-size="12" text-anchor="middle" fill="#404040" font-weight="bold">PK</text>
+<text x="42" y="47.25" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Id</text>
+<text x="18" y="70.2" font-size="12" text-anchor="middle" fill="#404040">FK</text>
+<text x="42" y="71.25" font-size="15" text-anchor="start" fill="#111111">OrderId</text>
+<text x="18" y="94.2" font-size="12" text-anchor="middle" fill="#404040">FK</text>
+<text x="42" y="95.25" font-size="15" text-anchor="start" fill="#111111">SessionId</text>
+<text x="18" y="118.2" font-size="12" text-anchor="middle" fill="#404040">FK</text>
+<text x="42" y="119.25" font-size="15" text-anchor="start" fill="#111111">SeatId</text>
+<text x="42" y="143.25" font-size="15" text-anchor="start" fill="#111111">Price</text>
+<text x="42" y="167.25" font-size="15" text-anchor="start" fill="#111111">IsActive</text>
 </g>
-<g id="Genres">
-<rect x="42" y="851" width="326" height="120" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
-<rect x="42" y="851" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
-<text x="59" y="884.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Genres</text>
-<text x="352" y="882.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Жанры</text>
-<rect x="43" y="903" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
-<text x="70" y="925.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
-<text x="98" y="926.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
-<text x="352" y="925.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="43" y="937" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="98" y="960.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Name</text>
-<text x="352" y="959.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+<g id="Genres" transform="translate(74 456)">
+<rect width="170" height="78" fill="#fff"/>
+<rect width="170" height="30" fill="#f1f1f1"/>
+<rect width="170" height="78" fill="none" stroke="#333333" stroke-width="1.2"/>
+<path d="M0 30H170 M0 54H170" fill="none" stroke="#333333" stroke-width="1"/>
+<text x="85" y="20.6" font-size="16" text-anchor="middle" fill="#111111" font-weight="bold">Genres</text>
+<text x="18" y="46.2" font-size="12" text-anchor="middle" fill="#404040" font-weight="bold">PK</text>
+<text x="42" y="47.25" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Id</text>
+<text x="42" y="71.25" font-size="15" text-anchor="start" fill="#111111">Name</text>
 </g>
-<g id="Halls">
-<rect x="477" y="851" width="326" height="120" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
-<rect x="477" y="851" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
-<text x="494" y="884.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Halls</text>
-<text x="787" y="882.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Залы</text>
-<rect x="478" y="903" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
-<text x="505" y="925.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
-<text x="533" y="926.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
-<text x="787" y="925.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="478" y="937" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="533" y="960.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Name</text>
-<text x="787" y="959.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">TEXT</text>
+<g id="Halls" transform="translate(310 488)">
+<rect width="170" height="78" fill="#fff"/>
+<rect width="170" height="30" fill="#f1f1f1"/>
+<rect width="170" height="78" fill="none" stroke="#333333" stroke-width="1.2"/>
+<path d="M0 30H170 M0 54H170" fill="none" stroke="#333333" stroke-width="1"/>
+<text x="85" y="20.6" font-size="16" text-anchor="middle" fill="#111111" font-weight="bold">Halls</text>
+<text x="18" y="46.2" font-size="12" text-anchor="middle" fill="#404040" font-weight="bold">PK</text>
+<text x="42" y="47.25" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Id</text>
+<text x="42" y="71.25" font-size="15" text-anchor="start" fill="#111111">Name</text>
 </g>
-<g id="Seats">
-<rect x="912" y="817" width="326" height="188" rx="0" fill="#FFFFFF" stroke="#45526A" stroke-width="1.8"/>
-<rect x="912" y="817" width="326" height="52" rx="0" fill="#192338" stroke="none" stroke-width="1.5"/>
-<text x="929" y="850.8" font-size="23" text-anchor="start" font-weight="700" fill="white">Seats</text>
-<text x="1222" y="848.8" font-size="17" text-anchor="end" font-weight="400" fill="#D9E1EF">Места</text>
-<rect x="913" y="869" width="324" height="34" rx="0" fill="#FFF1EC" stroke="none" stroke-width="1.5"/>
-<text x="940" y="891.4" font-size="16" text-anchor="middle" font-weight="700" fill="#B73520">PK</text>
-<text x="968" y="892.5" font-size="19" text-anchor="start" font-weight="700" fill="#243248">Id</text>
-<text x="1222" y="891.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="913" y="903" width="324" height="34" rx="0" fill="#F2F5FA" stroke="none" stroke-width="1.5"/>
-<rect x="913" y="903" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="940" y="925.4" font-size="16" text-anchor="middle" font-weight="700" fill="#45526A">FK</text>
-<text x="968" y="926.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">HallId</text>
-<text x="1222" y="925.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="913" y="937" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="968" y="960.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Row</text>
-<text x="1222" y="959.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
-<rect x="913" y="971" width="324" height="1" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="968" y="994.5" font-size="19" text-anchor="start" font-weight="400" fill="#243248">Number</text>
-<text x="1222" y="993.1" font-size="15" text-anchor="end" font-weight="400" fill="#52617A">INTEGER</text>
+<g id="Seats" transform="translate(570 464)">
+<rect width="170" height="126" fill="#fff"/>
+<rect width="170" height="30" fill="#f1f1f1"/>
+<rect width="170" height="126" fill="none" stroke="#333333" stroke-width="1.2"/>
+<path d="M0 30H170 M0 54H170" fill="none" stroke="#333333" stroke-width="1"/>
+<text x="85" y="20.6" font-size="16" text-anchor="middle" fill="#111111" font-weight="bold">Seats</text>
+<text x="18" y="46.2" font-size="12" text-anchor="middle" fill="#404040" font-weight="bold">PK</text>
+<text x="42" y="47.25" font-size="15" text-anchor="start" fill="#111111" font-weight="bold">Id</text>
+<text x="18" y="70.2" font-size="12" text-anchor="middle" fill="#404040">FK</text>
+<text x="42" y="71.25" font-size="15" text-anchor="start" fill="#111111">HallId</text>
+<text x="42" y="95.25" font-size="15" text-anchor="start" fill="#111111">Row</text>
+<text x="42" y="119.25" font-size="15" text-anchor="start" fill="#111111">Number</text>
 </g>
-<g id="relationships">
-<polyline points="368,254 477,254" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
-<text x="383" y="244.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">1</text>
-<text x="452" y="244.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">0..*</text>
-<polyline points="803,254 912,254" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
-<text x="818" y="244.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">1</text>
-<text x="887" y="244.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">0..*</text>
-<polyline points="368,588 477,588" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
-<text x="383" y="578.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">1</text>
-<text x="452" y="578.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">0..*</text>
-<polyline points="803,605 912,605" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
-<text x="818" y="595.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">1</text>
-<text x="887" y="595.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">0..*</text>
-<polyline points="803,920 912,920" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
-<text x="818" y="910.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">1</text>
-<text x="887" y="910.1" font-size="18" text-anchor="middle" font-weight="700" fill="#192338">0..*</text>
-<polyline points="1075,373 1075,468" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
-<text x="1088" y="398.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">1</text>
-<text x="1088" y="455.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">0..*</text>
-<polyline points="205,851 205,673" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
-<text x="218" y="838.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">1</text>
-<text x="218" y="698.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">0..*</text>
-<polyline points="640,851 640,707" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
-<text x="653" y="838.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">1</text>
-<text x="653" y="732.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">0..*</text>
-<polyline points="1075,817 1075,724" fill="none" stroke="#45526A" stroke-width="2.3" stroke-linejoin="round"/>
-<text x="1088" y="804.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">1</text>
-<text x="1088" y="749.1" font-size="18" text-anchor="start" font-weight="700" fill="#192338">0..*</text>
-</g>
-<rect x="42" y="1038" width="1196" height="1.5" rx="0" fill="#C5CEDB" stroke="none" stroke-width="1.5"/>
-<text x="42" y="1080.5" font-size="19" text-anchor="start" font-weight="700" fill="#B73520">PK</text>
-<text x="80" y="1080.5" font-size="19" text-anchor="start" font-weight="400" fill="#52617A">первичный ключ</text>
-<text x="340" y="1080.5" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">FK</text>
-<text x="378" y="1080.5" font-size="19" text-anchor="start" font-weight="400" fill="#52617A">внешний ключ</text>
-<text x="620" y="1080.5" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">1</text>
-<text x="658" y="1080.5" font-size="19" text-anchor="start" font-weight="400" fill="#52617A">одна запись</text>
-<text x="883" y="1080.5" font-size="19" text-anchor="start" font-weight="700" fill="#45526A">0..*</text>
-<text x="921" y="1080.5" font-size="19" text-anchor="start" font-weight="400" fill="#52617A">нет записей, одна или больше</text>
-<text x="42" y="1121.8" font-size="20" text-anchor="start" font-weight="400" fill="#192338">На одно место на одном сеансе может быть только один действующий билет (IsActive = 1).</text>
 </svg>
